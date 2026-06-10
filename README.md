@@ -1,16 +1,23 @@
 ## Hi there 👋
+# Hi, I'm Dinithi👋
 
-<!--
-**dtbliss25-lab/dtbliss25-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software QA Engineer specializing in:
+- UI Automation
+- API Testing
+- CI/CD Quality Gates
+- Performance Testing
 
-Here are some ideas to get you started:
+## Tech Stack
+- Selenium
+- Playwright
+- Cypress
+- Postman
+- REST Assured
+- JMeter
+- Jenkins
+- GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- E-commerce UI automation framework
+- API regression suite
+- Performance testing project
